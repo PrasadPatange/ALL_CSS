@@ -1,0 +1,44 @@
+<!-- 
+8: Grid Layout Introduction
+What is CSS Grid?
+Basic Grid properties (display, grid-template-columns, grid-template-rows)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid</title>
+    <style>
+        .container{
+            display: grid; /*By default, items stack in rows.*/
+            grid-template-columns:2fr 1fr; /*1fr = 1 fraction (equal space)*/
+            gap: 20px;
+            grid-template-rows:100px 200px;
+            background-color: aqua;
+            height: 500px;
+            width: 400px;
+        }
+        .box{
+            background-color: bisque;
+            height: 50px;
+            width: 50px;
+            margin: 10px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!--------------- grid ---------------------------------->
+     <!-- <p>flex-direction: row</p> -->
+    <div class="container">
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+        <div class="box">box 4</div>
+        <div class="box">box 5</div>
+        <div class="box">box 6</div>
+    </div>
+   
+</body>
+</html>

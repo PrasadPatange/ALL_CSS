@@ -1,0 +1,47 @@
+<!-- 
+Pseudo-classes and Pseudo-elements
+What are pseudo-classes and pseudo-elements? 
+Common examples (:hover, :before, :after) 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-classes and Pseudo-elements</title>
+    <style>
+        .btn{
+          height: 50px;
+          width: 70px;
+          background-color: blue;
+          color: white;  
+          border: none;
+        }
+        /* Pseudo class */
+        .btn:hover{
+         background-color: yellow;
+         color: black;
+        }
+        input:focus{
+            border: 5px solid green;
+            outline: none;
+        }
+        /* Pseudo element */
+        h1::before{
+            content: 'Hii 🔥 ';
+        }
+        h1::after{
+            content:' Prasad'
+        }
+        h1::first-letter{
+            font-size: 50px;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome</h1>
+    <input type="text" placeholder="Enter Name">
+    <button class="btn">Hover Me</button>
+</body>
+</html>

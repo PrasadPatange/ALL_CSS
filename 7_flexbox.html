@@ -1,0 +1,167 @@
+<!-- 
+7: Flexbox Introduction 
+What is Flexbox? 
+Basic Flexbox properties (display, flex-direction, justify-content) 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+    <style>
+        .container-row{
+            display: flex;
+            flex-direction: row; /*default*/
+            background-color: aqua;
+            height: 200px;
+            width: 400px;
+        }
+        .container-row-reverse{
+            display: flex;
+            flex-direction: row-reverse; 
+            background-color: aqua;
+            height: 200px;
+            width: 400px;
+        }
+        .container-column{
+            display: flex;
+            flex-direction: column; 
+            background-color: aqua;
+            height: 200px;
+            width: 400px;
+        }
+        .container-column-reverse{
+            display: flex;
+            flex-direction: column-reverse; 
+            background-color: aqua;
+            height: 200px;
+            width: 400px;
+        }
+        .container-justify{
+            display: flex;
+            /*justify-content: flex-start; */ /*default*/
+            /* justify-content: flex-end;  */
+            /* justify-content: space-between;  */
+            /* justify-content: space-around;  */
+            /* justify-content: space-evenly;  */
+            justify-content: center; 
+            background-color: rgb(210, 229, 229);
+            height: 200px;
+            width: 400px;
+        }
+        .container-align-item{
+            display: flex;
+            /*align-items: stretch; *//*default*/
+            /* align-items: flex-start; */
+            /* align-items: flex-end; */
+            /* align-items: baseline; */
+            align-items: center;
+            background-color: rgb(218, 26, 80);
+            height: 200px;
+            width: 400px;
+        }
+         .special {
+            align-self: flex-end;
+        }
+        .container-flex-wrap{
+            display: flex;
+            /* flex-wrap: nowrap; */ /*default*/
+            /* flex-wrap: wrap-reverse;  */
+            flex-wrap: wrap; 
+            gap: 10px;
+            background-color: rgb(125, 84, 237);
+            height: 200px;
+            width: 400px;
+        }
+        .container-center{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: rgb(125, 84, 237);
+            height: 200px;
+            width: 400px;
+        }
+        .box{
+            background-color: bisque;
+            height: 50px;
+            width: 50px;
+            margin: 10px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!--------------- flex-direction ---------------------------------->
+    <!-- flex-direction: row -->
+     <p>flex-direction: row</p>
+    <div class="container-row">
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+    </div>
+    <!-- flex-direction: row-reverse -->
+     <!-- <p>flex-direction:  row-reverse</p>
+    <div class="container-row-reverse">
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+    </div> -->
+    <!-- flex-direction: column -->
+     <!-- <p>flex-direction: column</p>
+    <div class="container-column">
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+    </div> -->
+    <!-- flex-direction: column-reverse -->
+     <!-- <p>flex-direction:  column-reverse</p>
+    <div class="container-column-reverse">
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+    </div> -->
+    <!------------------justify-content(horizontal spacing)--------------------------------- -->
+    <!-- justify-content: center -->
+    <p> justify-content: center (horizantal spacing)</p>
+    <div class="container-justify">
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+    </div>
+    <!------------------ADVANCED - align-items(vertical spacing)---------------------------------- -->
+    <!-- align-items: center -->
+    <p> align-items: center (vertical spacing)</p>
+    <div class="container-align-item">
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+    </div>
+    <!------------------ ADVANCED - align-self --------------------------------- -->
+    <!-- align-self: flex-end; -->
+    <p>align-self: flex-end</p>
+    <div class="container-align-item">
+        <div class="box">box 1</div>
+        <div class="box special">box 2</div>
+        <div class="box">box 3</div>
+    </div>
+    <!------------------ ADVANCED - flex-wrap --------------------------------- -->
+    <!-- flex-wrap: wrap -->
+    <p>flex-wrap: wrap</p>
+    <div class="container-flex-wrap">
+        <div class="box">box 1</div>
+        <div class="box">box 2</div>
+        <div class="box">box 3</div>
+        <div class="box">box 4</div>
+        <div class="box">box 5</div>
+        <div class="box">box 6</div>
+        <div class="box">box 7</div>
+    </div>
+    <!------------------ ADVANCED - Centering Content Perfectly --------------------------------- -->
+    <!--Centering Content Perfectly -->
+    <p>Centering Content Perfectly</p>
+    <div class="container-center">
+        <div class="box">box 1</div>
+    </div>
+</body>
+</html>

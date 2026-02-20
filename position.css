@@ -1,0 +1,44 @@
+* {
+  box-sizing: border-box;
+}
+
+.description {
+  margin: 10px;
+}
+
+.center {
+  margin: 10px;
+  width: 200px;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid black;
+}
+.relative {
+  background-color: yellow;
+  position:relative;
+  top: 20px;
+  left:250px;
+}
+
+.absolute {
+  background-color: red;
+  position: absolute;
+  top: 0px;
+  right: 20px;
+}
+
+.fixed {
+  background-color: pink;
+  position:fixed;
+  top: 0px;
+  left: 520px;
+}
+
+.sticky {
+  background-color: gold;
+  position: sticky;
+  top:10px;
+  left:20px;
+}

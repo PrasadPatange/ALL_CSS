@@ -1,0 +1,65 @@
+<!-- CSS Animations Keyframes
+Animation properties
+(animation-name, animation-duration, animation-timing-function)
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation using KeyFrame</title>
+    <style>
+        .box{
+            height: 200px;
+            width: 200px;
+            background-color: blue;
+            animation-name: moveBox;
+            animation-duration: 2s;
+            animation-timing-function: ease-in-out;
+        }
+        @keyframes moveBox{
+            from{
+                transform: translateX(0);
+            }
+            to{
+                transform: translateX(500px);
+            }
+        }
+        /* ball */
+        .ball{
+            background-color: red;
+            height: 80px;
+            width: 80px;
+            border-radius: 50%;
+            animation-name: bounce;
+            animation-duration: 1s;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+        }
+        @keyframes bounce{
+            0%{
+               transform: translateY(0);
+               /* transform: translateX(0); */
+            }
+            50%{
+                transform: translateY(150px);
+                  /* transform: translateX(150px); */
+            }
+            100%{
+                transform: translateY(0);
+                /* transform: translateX(0); */
+            }
+        }
+        .border{
+           margin-top: 149px;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+    <!-- <div class="box"></div> -->
+
+    <div class="ball"></div>
+    <div class="border"></div>
+</body>
+</html>

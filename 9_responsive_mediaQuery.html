@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+    <style>
+      .container{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 200px;
+        width: 200px;
+        background: yellow;
+        border: 2px solid black;
+      }
+
+    @media (max-width: 1200px) { 
+         .container{
+              background:whitesmoke
+         }
+    }
+    @media (max-width: 992px) {
+         .container{
+              background:red
+         }
+     }
+    @media (max-width: 768px) {
+         .container{
+              background:navy;
+              color: white;
+         }
+     }
+    @media (max-width: 576px) {
+         .container{
+              background:pink
+         }
+     }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+            I am Responsive
+    </div>
+</body>
+</html>

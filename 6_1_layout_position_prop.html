@@ -1,0 +1,77 @@
+<!-- 
+Layout Basics - 2
+Positioning (static, relative, absolute, fixed, sticky) 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Positioning</title>
+    <style>
+         body {
+            height: 1500px;
+            }
+        /* static (default) */
+        .staticBox{
+           position:static;
+           background-color: aqua;
+           height: 200px;
+           width: 200px;
+        }
+        /* relative */
+        .relativeBox{
+           position: relative;
+           background-color: rgb(201, 244, 30);
+           top:0px;
+           left: 200px;
+           height: 200px;
+           width: 200px;
+        }
+        /* absolute */
+        .parent{
+            position: relative;
+            width: 300px;
+            height: 200px;
+            background-color: lightgray;
+        }
+        .child{
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            background-color: orange;
+        }
+        /* fixed */
+        .fixedBox{
+            position: fixed;
+            top: 10px;
+            left: 250px;
+            height: 200px;
+            width: 200px;
+            background-color: blanchedalmond;
+        }
+        /* sticky */
+        .stickyBox{
+            position: sticky;
+            top:0;
+            background-color: blue;
+            color: white;
+            height: 50px;
+        }
+    </style>
+</head>
+<body>
+    <!-- static (default) -->
+     <div class="staticBox">This is static</div>
+     <!-- relative -->
+      <div class="relativeBox">This is relative</div>
+      <!-- absolute -->
+       <div class="parent">
+        <div class="child">This is absolute</div>
+       </div>
+       <!-- fixed -->
+        <div class="fixedBox">This is Fixed</div>
+        <!-- sticky -->
+         <div class="stickyBox">This is sticky bar</div>
+</body>
+</html>

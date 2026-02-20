@@ -1,0 +1,40 @@
+<!-- 
+CSS Variables
+What are CSS variables?
+How to use and manage variables 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variables</title>
+    <style>
+        :root{
+            /*Global Variables*/
+            --primary-color: blue;
+            --secondary-color: grey;
+            --padding: 10px;
+            --text-color: white;
+        }
+        button{
+            background: var(--primary-color);
+            color: var(--text-color);
+            padding: var(--padding);
+            border: none;
+        }
+        .card{
+            --card-color: purple; /*Local Variable*/
+            background: var(--card-color);
+            color: var(--text-color);
+            border: 1px solid var(--secondary-color);
+            padding: var(--padding);
+        }
+    </style>
+</head>
+<body>
+    <button>Click Me</button>
+    <br><br>
+    <div class="card">Card Content</div>
+</body>
+</html>

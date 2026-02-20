@@ -1,0 +1,45 @@
+<!-- 
+5: Colors and Backgrounds
+Color values (hex, RGB, HSL)
+Background properties (background-color, background-image) 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colors and Backgrounds</title>
+    <style>
+     /*  color values */
+     .hexColor{
+        color: #ff5733;
+     }
+     .rgbColor{
+       color: rgb(107, 51, 52);
+     }
+     .hslColor{
+       color: hsl(254, 31%, 43%)
+     }
+     /* background prop */
+     .box{
+      height: 500px;
+      width: 100%;
+      border: 2px solid red;
+      background-color: blueviolet;
+      background-image: url('https://images.pexels.com/photos/34804000/pexels-photo-34804000.jpeg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center
+     }
+    </style>
+</head>
+<body>
+    <!-- color values -->
+     <p class="hexColor"> This text uses HEX color </p>
+     <p class="rgbColor"> This text uses RGB color </p>
+     <p class="hslColor"> This text uses HSL color </p>
+
+     <!-- background properties -->
+      <div class="box"></div>
+</body>
+</html>
